@@ -1,16 +1,59 @@
-## Hi there 👋
+# 👋 Hi, I'm Jay Mahajan
 
-<!--
-**Jaymahajn/Jaymahajn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring **DevOps Engineer** | Cloud & Automation Enthusiast  
+📍 Based in the UK  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Background in Computer Engineering & Commerce
+- 🔧 Currently learning **DevOps tools and practices**
+- 🐳 Hands-on with **Docker**, **Linux**, **Git & GitHub**
+- ☁️ Exploring **Cloud, CI/CD, and Containerization**
+- 📈 Goal: Build real-world DevOps projects and grow as an engineer
+
+---
+
+## 🛠️ Skills & Tools
+
+- **Operating Systems:** Linux (Ubuntu)
+- **Version Control:** Git, GitHub
+- **Containers:** Docker, Docker Compose
+- **Languages:** Python, Bash (basic)
+- **Web Basics:** Flask, Node.js (basic)
+- **Cloud & DevOps (Learning):**
+  - CI/CD concepts
+  - Docker networking & volumes
+  - Kubernetes (basics)
+
+---
+
+## 📂 Projects
+
+- 🐳 **Dockerized Python & Node.js Apps**
+- 🔐 **Basic DevOps & Networking Practice**
+- ⚙️ **CI/CD and Container Experiments**
+
+*(More projects coming soon 🚧)*
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Docker & Docker Compose
+- Kubernetes fundamentals
+- CI/CD pipelines
+- Cloud basics (AWS)
+- Shell scripting
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/jay-mahajan-67662117b/
+- 📧 Email: jaymahajan.uk@gmail.com
+
+---
+
+⭐ *Always learning, always building.*
